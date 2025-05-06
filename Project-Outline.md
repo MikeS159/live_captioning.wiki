@@ -20,6 +20,11 @@ Setup and deployment will look something like this, before performance:
 -	Run software
 # Research
 
+Initial research into this project is from these source
+
+[Comparative analysis between a respeaking captioning system and a captioning system without human intervention](https://link.springer.com/article/10.1007/s10209-022-00926-3#Sec6)
+
+[Offcom - The quality of live subtitling](https://www.ofcom.org.uk/tv-radio-and-on-demand/accessibility/subtitling)
 
 # Subtitle presentation
 There are 2 options for displaying subtitles, scrolling or block. Scrolling appears in time with the words as they are spoken, which minimizes latency. Block presentation shows blocks of text, before switching to the next block, often one sentence at a time or other sensible break point.
